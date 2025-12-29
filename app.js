@@ -96,3 +96,33 @@
 // colorNames.splice(dltIndexNumber , howColorDlt );
 
 // document.write(colorNames + '<br>');
+
+
+
+
+
+// var cityName = ['Karachi','Lahore','Islamabad','Multan','Peshawar','Hyderabad','Sialkot']
+
+// console.log(cityName);
+
+// var cities = cityName.slice(2 , 5)
+
+// console.log(cities);
+
+
+
+    // var manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+    //   document.write(
+    //     `<select>` +
+    //     ` <option> ${manufacturers[0]}</option>`+
+    //     ` <option> ${manufacturers[1]}</option>`+
+    //     ` <option> ${manufacturers[2]}</option>`+
+    //     ` <option> ${manufacturers[3]}</option>`+
+    //     ` <option> ${manufacturers[4]}</option>`+
+    //     ` <option> ${manufacturers[5]}</option>`+
+    //     `</select>`
+
+    //   );
+
+
